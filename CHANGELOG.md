@@ -8,6 +8,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com), adheres t
 
 ### :dependabot: Building and Dependencies
 
-* [`289d4e5`](https://github.com/northwood-labs/aws-sso-manager/commit/289d4e5a947bc25792dc9dbeba20fd5bad6485a1): **deps**: Bump `the` batch group with 7 updates ([#39](@REPO/issues/39)) ([@dependabot](https://github.com/dependabot))
+* [`96b5feb`](https://github.com/northwood-labs/aws-sso-manager/commit/96b5febaacfe6a5422d2579ca7e8b5369d82215a): **deps**: Bump `the` batch group in /tools/regions with 3 updates ([#38](@REPO/issues/38)) ([@dependabot](https://github.com/dependabot))
 
 <p>Generated on 2026-12-15.</p>
